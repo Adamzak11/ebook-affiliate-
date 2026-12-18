@@ -30,7 +30,7 @@ kicker: Sistem penjejakan prestasi yang boleh dicetak atau dibina dalam spreadsh
 
 ### Contoh baris yang telah diisi (contoh rekaan untuk latihan)
 
-| # | Tarikh | Produk | Format | Hook | Tontonan | Masa tontonan purata (s) | Klik produk | CTR (%) | Pesanan | Anggaran komisen (RM) |
+| # | Tarikh | Produk | Format | Hook | Tontonan | Purata tonton (s) | Klik produk | CTR (%) | Pesanan | Komisen (RM) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 03/02 | Bekas kedap | Demo | "Saya terbalikkan..." | 4,200 | 9.1 | 126 | 3.0 | 7 | 42.00 |
 | 2 | 04/02 | Penyusun laci | Edukasi | "3 kesilapan..." | 2,800 | 11.4 | 42 | 1.5 | 2 | 9.60 |

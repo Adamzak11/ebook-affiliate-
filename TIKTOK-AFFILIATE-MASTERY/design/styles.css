@@ -395,3 +395,10 @@ ol.refs li { display: flex; gap: 3mm; padding: 2mm 0; border-bottom: 0.5pt solid
 p:has(+ .tbl), p:has(+ figure.diagram) { break-after: avoid; page-break-after: avoid; }
 .tbl.ws th { font-size: 6.9pt; letter-spacing: 0; padding-left: 1.6mm; padding-right: 1.6mm; }
 .tbl.ws td { padding-left: 1.6mm; padding-right: 1.6mm; }
+
+/* Jadual sangat lebar (9+ lajur): kunci kepada lebar kandungan supaya Chromium
+   tidak mengecilkan keseluruhan dokumen (shrink-to-fit). */
+.tbl table:has(th:nth-child(9)) { table-layout: fixed; width: 100%; font-size: 6.8pt; }
+.tbl table:has(th:nth-child(9)) th, .tbl table:has(th:nth-child(9)) td { padding-left: 1.2mm; padding-right: 1.2mm; overflow-wrap: break-word; hyphens: auto; letter-spacing: 0; }
+.tbl table:has(th:nth-child(9)) th:first-child, .tbl table:has(th:nth-child(9)) td:first-child { width: 7mm; }
+.tbl table:has(th:nth-child(9)) th { font-size: 6.4pt; }

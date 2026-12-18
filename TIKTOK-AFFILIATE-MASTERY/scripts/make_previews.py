@@ -179,7 +179,7 @@ def designs(P):
     slides = [
         ("toc", "Isi Kandungan", "14 bab, dari asas hingga pelan tindakan", (0, 0.62)),
         ("ecosystem", "Bab 1 · Ekosistem", "Faham cara komisen dijana sebelum mula", (0, 0.62)),
-        ("chr", "Bab 2 · Kesihatan Akaun", "CHR & PPS dijelaskan dengan data rasmi", (0, 0.62)),
+        ("chr", "Bab 2 · Kesihatan Akaun", "CHR & PPS dijelaskan dengan data rasmi", (0.40, 0.52)),
         ("hpsdc", "Bab 7 · Formula Hook", "Hook → Problem → Solution → Demo → CTA", (0.36, 0.62)),
         ("funnel", "Bab 11 · Analytics", "Kenal pasti di mana penonton berhenti", (0, 0.62)),
         ("plan30", "Bab 14 · Pelan 30 Hari", "Objektif, aktiviti, hasil & checklist setiap hari", (0, 0.62)),

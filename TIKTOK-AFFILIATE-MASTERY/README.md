@@ -3,7 +3,7 @@
 **From Zero to Content That Converts**
 Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia · Brand: **MR REMY**
 
-Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIATE_MASTERY_2027.pdf) (A4 potret, 176 halaman).
+Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIATE_MASTERY_2027.pdf) (A4 potret, 188 halaman).
 
 ---
 
@@ -87,6 +87,14 @@ Proses binaan:
 
 Jana semula selepas ebook dikemas kini: `python3 scripts/make_previews.py` (perlu Playwright; nombor halaman dicari secara automatik).
 
+## Salespage
+
+`marketing/salespage/index.html` ialah halaman jualan satu fail (BM, warna brand) dengan imej dalam `marketing/salespage/img/`.
+
+- **Sebelum lancar**, isi objek `CONFIG` di hujung `index.html`: `harga`, `hargaAsal` (hanya jika benar) dan `pautanCheckout`. Selagi kosong, halaman memaparkan "RM—" dan kotak "Mod draf".
+- Tiada testimoni, kiraan detik, kekurangan stok atau jaminan pendapatan. Tambah testimoni hanya jika ia daripada pembeli sebenar dengan izin mereka.
+- Semua angka (188 halaman, 14 bab, 7 bonus, 35 sumber, 100 idea, 100 hook, 30 skrip, 16 prompt) dipadankan dengan ebook.
+
 ## Prinsip ketepatan
 
 - Setiap fakta penting dirujuk kepada sumber rasmi TikTok Shop Malaysia, TikTok global, Content Forum Malaysia atau LHDN. Lihat `research/fact_check.md`.
@@ -108,11 +116,11 @@ PDF dirender kepada imej setiap halaman (`pdftoppm`) dan disemak melalui contact
 | 2 | Sitasi | 34 daripada 35 sumber disitasi dalam teks (S27 hanya dalam Rujukan). Tiada ID sitasi yang tidak sah (disemak automatik semasa binaan) |
 | 3 | Ejaan BM | Imbasan corak kesilapan biasa (`di`+kata kerja, `samada`, perkataan berulang, `komisyen`, `afiliasi`): tiada kesilapan ditemui |
 | 4 | Konsistensi istilah | "Skor Kesesuaian Kandungan" diseragamkan (sebelum ini bercampur dengan "Content Fit Score"); "Pameran", "Pasaran Produk", "CHR", "PPS" konsisten |
-| 5 | Layout | 176 halaman disemak. Diperbaiki: jadual lembaran kerja terlalu sempit untuk ditulis, tajuk "Contoh Minggu" terpisah daripada jadualnya, jadual mingguan planner terbelah antara halaman, jadual tracker melimpah ke halaman seterusnya, pengepala jadual terpotong di tengah perkataan |
+| 5 | Layout | 188 halaman disemak. Diperbaiki: jadual lembaran kerja terlalu sempit untuk ditulis, tajuk "Contoh Minggu" terpisah daripada jadualnya, jadual mingguan planner terbelah antara halaman, jadual tracker melimpah ke halaman seterusnya, pengepala jadual terpotong di tengah perkataan. Satu jadual contoh 11 lajur (Bonus 7) terlebih lebar 46px dan menyebabkan Chromium mengecilkan seluruh dokumen ke ~93%, meninggalkan jalur putih pada kulit, pembahagi bab dan halaman penutup; kini dikunci kepada lebar kandungan dan semua halaman penuh disahkan memenuhi kertas |
 | 6 | Nombor halaman | Nombor halaman Isi Kandungan diambil daripada PDF sebenar dan sepadan dengan `page_map.json` |
 | 7 | Jadual & rajah | Semua rajah dalam sempadan; nombor rajah Bab 2 diselaraskan mengikut susunan (2.1 sampel, 2.2 CHR, 2.3 PPS) |
 | 8 | Pautan | 485 pautan dalaman: semua sasaran wujud. 34 URL luaran unik: semua memulangkan HTTP 200 pada 18/12/2026 |
-| 9 | Kandungan terpotong | Semakan kotak sempadan teks (`pdftotext -bbox`): tiada perkataan melepasi margin. Halaman paling jarang masih mempunyai 68 perkataan (halaman pembahagi bab), maka tiada halaman kosong tidak sengaja |
+| 9 | Kandungan terpotong | Semakan kotak sempadan teks (`pdftotext -bbox`): tiada perkataan melepasi margin. Halaman paling jarang masih mempunyai 61 perkataan (halaman pembahagi bab), maka tiada halaman kosong tidak sengaja |
 | 10 | Kelengkapan | 14 bab + 7 bonus + Rujukan + penutup. Setiap hari dalam pelan 30 hari mempunyai Objektif, Aktiviti, Hasil dan Checklist |
 
 Ciri PDF: A4 potret, tagged PDF, 45 bookmark, metadata lengkap, fon terbenam, saiz ≈ 5.3 MB.
