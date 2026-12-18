@@ -72,6 +72,21 @@ Proses binaan:
 | `:::day 5 \| Tajuk` | Kad harian (Bab 14) |
 | `- [ ] item` | Kotak semak |
 
+## Imej pemasaran (preview isi ebook)
+
+`marketing/` mengandungi imej preview yang dijana daripada **halaman sebenar** PDF (bukan imej AI), dalam warna brand:
+
+| Fail | Saiz | Kegunaan |
+|---|---|---|
+| `isi-ebook-grid_1080x1080.png` | 1:1 | Post IG/FB: 6 halaman dalam |
+| `bonus-ebook_1080x1080.png` | 1:1 | Post: 7 bonus |
+| `isi-ebook-spread_1080x1350.png` | 4:5 | Post IG: dua halaman terbuka |
+| `isi-ebook-story_1080x1920.png` | 9:16 | TikTok / Story / Reels |
+| `isi-ebook-banner_1920x1080.png` | 16:9 | Landing page / header |
+| `carousel-01` … `carousel-08_1080x1350.png` | 4:5 | Carousel 8 slaid |
+
+Jana semula selepas ebook dikemas kini: `python3 scripts/make_previews.py` (perlu Playwright; nombor halaman dicari secara automatik).
+
 ## Prinsip ketepatan
 
 - Setiap fakta penting dirujuk kepada sumber rasmi TikTok Shop Malaysia, TikTok global, Content Forum Malaysia atau LHDN. Lihat `research/fact_check.md`.
