@@ -235,7 +235,7 @@ def cover_page():
   <div class="cover-grid"></div>
   {DIAGRAMS['cover-art']}
   <div class="cover-top">
-    <div class="brand">{BOLT}<span>MAMATKILAT</span></div>
+    <div class="brand"><span>MR REMY</span></div>
     <div class="edition">EDISI 2027</div>
   </div>
   <div class="cover-main">
@@ -255,20 +255,20 @@ def copyright_page():
     return f"""
 <section class="front copyright" id="hak-cipta">
   <div class="front-inner">
-    <div class="brand dark">{BOLT}<span>MAMATKILAT</span></div>
+    <div class="brand dark"><span>MR REMY</span></div>
     <h2 class="front-h">TikTok Affiliate Mastery</h2>
     <p class="front-lead">From Zero to Content That Converts<br>Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia</p>
     <dl class="meta">
       <dt>Edisi</dt><dd>2027 (Edisi Pertama)</dd>
-      <dt>Penerbit</dt><dd>MAMATKILAT</dd>
+      <dt>Penerbit</dt><dd>MR REMY</dd>
       <dt>Bahasa</dt><dd>Bahasa Melayu Malaysia</dd>
       <dt>Tarikh semakan fakta</dt><dd>18 Disember 2026</dd>
       <dt>Format</dt><dd>PDF digital, saiz A4</dd>
     </dl>
-    <p>Hak cipta &copy; 2026 MAMATKILAT. Hak cipta terpelihara. Tiada bahagian daripada penerbitan ini boleh diterbitkan semula, disimpan dalam sistem dapatan semula, atau dipindahkan dalam apa-apa bentuk atau dengan apa-apa cara, sama ada elektronik, mekanikal, fotokopi, rakaman atau sebaliknya, tanpa kebenaran bertulis daripada penerbit, kecuali petikan ringkas untuk tujuan ulasan.</p>
+    <p>Hak cipta &copy; 2026 MR REMY. Hak cipta terpelihara. Tiada bahagian daripada penerbitan ini boleh diterbitkan semula, disimpan dalam sistem dapatan semula, atau dipindahkan dalam apa-apa bentuk atau dengan apa-apa cara, sama ada elektronik, mekanikal, fotokopi, rakaman atau sebaliknya, tanpa kebenaran bertulis daripada penerbit, kecuali petikan ringkas untuk tujuan ulasan.</p>
     <p>Pembeli dibenarkan mencetak salinan untuk kegunaan peribadi. Pengedaran semula, penjualan semula atau perkongsian fail ini secara awam adalah dilarang.</p>
-    <p><strong>Tanda dagangan.</strong> TikTok, TikTok Shop dan nama berkaitan ialah tanda dagangan pemilik masing-masing. Ebook ini ialah penerbitan bebas oleh MAMATKILAT. Ia <strong>tidak bergabung dengan, ditaja atau disahkan oleh TikTok, ByteDance atau mana-mana entiti berkaitan</strong>. Nama fungsi platform digunakan semata-mata untuk tujuan penerangan.</p>
-    <p><strong>Tiada tangkapan skrin antara muka TikTok digunakan.</strong> Semua rajah dalam ebook ini ialah ilustrasi konsep yang dihasilkan oleh MAMATKILAT dan tidak mewakili paparan sebenar aplikasi.</p>
+    <p><strong>Tanda dagangan.</strong> TikTok, TikTok Shop dan nama berkaitan ialah tanda dagangan pemilik masing-masing. Ebook ini ialah penerbitan bebas oleh MR REMY. Ia <strong>tidak bergabung dengan, ditaja atau disahkan oleh TikTok, ByteDance atau mana-mana entiti berkaitan</strong>. Nama fungsi platform digunakan semata-mata untuk tujuan penerangan.</p>
+    <p><strong>Tiada tangkapan skrin antara muka TikTok digunakan.</strong> Semua rajah dalam ebook ini ialah ilustrasi konsep yang dihasilkan oleh MR REMY dan tidak mewakili paparan sebenar aplikasi.</p>
     <p><strong>Fon:</strong> Inter, Space Grotesk dan JetBrains Mono (SIL Open Font License 1.1).</p>
   </div>
 </section>"""
@@ -323,7 +323,7 @@ def divider(num_label, title, kicker, subs, anchor, kind="BAB"):
     return f"""
 <section class="divider" id="{anchor}">
   <div class="div-grid"></div>
-  <div class="div-top"><span class="div-label">{kind}</span><span class="div-brand">{BOLT}MAMATKILAT</span></div>
+  <div class="div-top"><span class="div-label">{kind}</span><span class="div-brand">MR REMY</span></div>
   <div class="div-num">{num_label}</div>
   <h1 class="div-title">{html.escape(title)}</h1>
   <p class="div-kicker">{html.escape(kicker)}</p>
@@ -363,7 +363,7 @@ def closing_page():
 <section class="closing" id="penutup">
   <div class="div-grid"></div>
   <div class="closing-inner">
-    <div class="brand">{BOLT}<span>MAMATKILAT</span></div>
+    <div class="brand"><span>MR REMY</span></div>
     <h2 class="closing-h">Mula kecil.<br>Uji dengan jujur.<br><span class="hl">Ulang yang berkesan.</span></h2>
     <p class="closing-p">Affiliate yang bertahan lama bukan yang paling bising. Mereka ialah pencipta yang paling dipercayai. Gunakan pelan 30 hari, rekod data anda, patuhi dasar, dan biarkan kandungan yang jujur bekerja untuk anda.</p>
     <div class="closing-steps">
@@ -371,7 +371,7 @@ def closing_page():
       <div><span>02</span>Cetak Content Planner &amp; Tracker</div>
       <div><span>03</span>Semak dasar rasmi setiap bulan</div>
     </div>
-    <div class="closing-foot">TikTok Affiliate Mastery · Edisi 2027 · &copy; 2026 MAMATKILAT</div>
+    <div class="closing-foot">TikTok Affiliate Mastery · Edisi 2027 · &copy; 2026 MR REMY</div>
   </div>
 </section>"""
 
@@ -430,8 +430,8 @@ def build_html(page_map=None):
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<title>TikTok Affiliate Mastery — Edisi 2027 | MAMATKILAT</title>
-<meta name="author" content="MAMATKILAT">
+<title>TikTok Affiliate Mastery — Edisi 2027 | MR REMY</title>
+<meta name="author" content="MR REMY">
 <meta name="description" content="Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia">
 <link rel="stylesheet" href="../design/styles.css">
 </head>
@@ -481,9 +481,9 @@ def set_metadata(pdf_path):
     w = PdfWriter(clone_from=r)
     w.add_metadata({
         "/Title": "TikTok Affiliate Mastery — Edisi 2027",
-        "/Author": "MAMATKILAT",
+        "/Author": "MR REMY",
         "/Subject": "Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia",
-        "/Keywords": "TikTok Affiliate, TikTok Shop Malaysia, content marketing, MAMATKILAT",
+        "/Keywords": "TikTok Affiliate, TikTok Shop Malaysia, content marketing, MR REMY",
     })
     w.page_mode = "/UseOutlines"
     with open(pdf_path, "wb") as fh:

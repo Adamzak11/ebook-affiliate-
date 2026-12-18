@@ -1,5 +1,5 @@
 """Vector infographics (SVG/HTML) used in the ebook. All are conceptual illustrations
-produced by MAMATKILAT — none depict the real TikTok interface.
+produced by MR REMY — none depict the real TikTok interface.
 Data-bearing charts (CHR scale, sample rules, PPS, commission rules) use figures from
 official sources cited in the caption."""
 

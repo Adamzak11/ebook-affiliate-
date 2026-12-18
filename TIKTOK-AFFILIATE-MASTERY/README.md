@@ -1,7 +1,7 @@
 # TIKTOK AFFILIATE MASTERY — Edisi 2027
 
 **From Zero to Content That Converts**
-Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia · Brand: **MAMATKILAT**
+Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia · Brand: **MR REMY**
 
 Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIATE_MASTERY_2027.pdf) (A4 potret, 176 halaman).
 
@@ -15,7 +15,7 @@ Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIA
 | Bab 1–14 | Pengenalan → TikTok Shop Malaysia → Akaun → Product research → Analisis produk → 9 formula kandungan → Hook & copywriting → Penghasilan video → AI tools → Strategi kandungan → Analytics → Optimisation & scaling → Polisi & compliance → Pelan 30 hari |
 | Bonus 1–7 | 100 idea kandungan · 100 hook BM · 30 templat skrip · Product research checklist · Content planner 30 hari · 16 prompt AI · Performance tracker |
 | Rujukan | 35 sumber (S1–S35) dengan URL boleh klik, tarikh kemas kini dan tarikh akses |
-| Penutup | Halaman penutup MAMATKILAT |
+| Penutup | Halaman penutup MR REMY |
 
 ## Struktur projek
 

@@ -1,7 +1,7 @@
 # Research Sources — TikTok Affiliate Mastery (Edisi 2027)
 
 **Tarikh akses untuk semua sumber:** 18 Disember 2026
-**Disediakan oleh:** Pasukan penyelidikan MAMATKILAT
+**Disediakan oleh:** Pasukan penyelidikan MR REMY
 **Kaedah:** Setiap halaman dibuka terus dari URL rasmi. Kandungan direkod seperti yang dipaparkan pada tarikh akses. Halaman Seller University Malaysia dipaparkan dalam Bahasa Melayu walaupun parameter `default_language=en` digunakan. Tajuk asal dalam Bahasa Melayu dikekalkan.
 
 > **Nota format tarikh:** Seller University memaparkan "Updated at: DD/MM/YYYY". Tarikh di bawah dibaca dalam format DD/MM/YYYY.
