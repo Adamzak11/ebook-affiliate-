@@ -111,7 +111,7 @@ Jika anda baru bermula, pertimbangkan untuk **mengelakkan** kategori kesihatan, 
 | AIGC dibenarkan dalam kandungan TikTok Shop hanya jika mematuhi Garis Panduan Komuniti dan dasar berkaitan, dan **mesti dilabel** | [S7, S23] |
 | AIGC yang memaparkan adegan atau orang yang kelihatan realistik **mesti dilabel** | [S23, S26] |
 | TikTok melabel secara automatik kandungan daripada kesan AI TikTok dan kandungan yang mempunyai Content Credentials (C2PA) | [S26] |
-| AIGC yang tidak didedahkan boleh dipotong **sehingga 40 mata CHR** | [S9] |
+| AIGC yang tidak didedahkan boleh dipotong **sehingga 20 mata CHR**. Penyamaran kandungan janaan AI ialah kategori berasingan, **sehingga 40 mata** | [S9] |
 | AI tidak patut digunakan untuk memalsukan pengalaman peribadi, kepuasan pengguna atau prestasi produk | [S32] |
 | Suntingan yang menyalahgambarkan rupa atau prestasi produk tidak dibenarkan **walaupun didedahkan** | [S32] |
 | Untuk rayuan berkaitan AIGC, simpan metadata fail asal dan tangkapan skrin prompt | [S13] |
@@ -205,7 +205,7 @@ Review yang jujur melindungi penonton, penjual yang baik dan reputasi anda sendi
 ### Bagaimana penguatkuasaan berfungsi
 
 - **CHR** bermula pada 200 dalam skala 0–1,000. Pelanggaran memotong mata [S9].
-- Potongan **sehingga 40 mata**: AIGC tidak didedahkan, kandungan tidak asli, produk dilarang, produk tiruan, ketidaksepadanan jenama. **Sehingga 20 mata**: dakwaan mengelirukan, lencongan trafik, harga mengelirukan. **Sehingga 10 mata**: kandungan tidak interaktif, dakwaan dibesar-besarkan [S9].
+- Potongan **sehingga 40 mata**: penyamaran kandungan janaan AI, kandungan tidak asli, produk dilarang, produk palsu, ketidaksepadanan jenama. **Sehingga 20 mata**: AIGC tidak didedahkan, dakwaan mengelirukan, lencongan trafik, harga mengelirukan, penyiaran berbilang, produk tiruan. **Sehingga 10 mata**: kandungan tidak interaktif, dakwaan dibesar-besarkan [S9].
 - Pada ambang **150 / 100 / 50**, video beli-belah, LIVE dan Pameran disekat selama **3 / 7 / 14 hari**. Pada **0**, akses e-dagang ditamatkan secara kekal [S9].
 - Potongan mata **reset selepas 90 hari** [S9, S13].
 - Komisen boleh **dibekukan sehingga 90 hari** semasa siasatan [S8].
@@ -218,7 +218,7 @@ Review yang jujur melindungi penonton, penjual yang baik dan reputasi anda sendi
 |---|---|---|---|
 | 1 | Tidak melabel video AI yang realistik | AIGC tidak didedahkan | [S9, S23] |
 | 2 | Muat naik semula video orang lain | Kandungan tidak asli | [S7, S9] |
-| 3 | Promosi produk dilarang atau tiruan | Produk dilarang / tiruan | [S7, S9] |
+| 3 | Promosi produk dilarang, palsu atau tiruan | Produk dilarang / palsu / tiruan | [S7, S9] |
 | 4 | Dakwaan kesihatan atau keputusan yang tidak benar | Dakwaan mengelirukan / misinformasi perubatan | [S7] |
 | 5 | Harga asal atau diskaun palsu | Harga mengelirukan | [S7, S9] |
 | 6 | Letak nombor telefon atau pautan luar dalam video beli-belah | Lencongan trafik | [S7, S9] |
@@ -249,7 +249,7 @@ Garis Panduan Influencer Content Forum menyenaraikan undang-undang dan garis pan
 Ebook ini **tidak** menghuraikan seksyen akta-akta tersebut. Untuk persoalan undang-undang, rujuk peguam.
 
 :::note Cukai
-LHDN mempunyai garis panduan layanan cukai bagi pendapatan influencer media sosial [S33]. Sejak peraturan e-invois, TIN diperlukan semasa permohonan affiliate [S1]. Butiran cukai anda bergantung pada situasi individu. Rujuk LHDN [S34] atau perunding cukai bertauliah.
+LHDN mempunyai garis panduan layanan cukai bagi pendapatan influencer media sosial [S33]. TikTok meminta TIN semasa pengesahan akaun affiliate [S1]. Ini syarat platform. Kewajipan e-Invois anda pula ditentukan oleh LHDN berdasarkan pendapatan atau jualan tahunan (lihat Bab 2) [S35]. Butiran cukai anda bergantung pada situasi individu. Rujuk LHDN [S34] atau perunding cukai bertauliah.
 :::
 
 ## Senarai Semak Compliance Sebelum Siar

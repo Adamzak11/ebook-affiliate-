@@ -232,7 +232,7 @@ Syarat tambahan untuk memulakan LIVE (seperti bilangan pengikut khusus untuk LIV
 
 | Status | Dokumen diperlukan | Catatan |
 |---|---|---|
-| **Warganegara Malaysia** | MyKad + Nombor Pengenalan Cukai (TIN) | Panduan rasmi menyatakan penyerahan TIN diwajibkan di bawah peraturan e-invois yang berkuat kuasa mulai 1 Julai 2026 [S1] |
+| **Warganegara Malaysia** | MyKad + Nombor Pengenalan Cukai (TIN) | Syarat **platform** untuk pengesahan akaun. Panduan TikTok menyatakan penyerahan maklumat cukai adalah wajib dan mengaitkannya dengan garis panduan e-invois mulai 1 Julai 2026 [S1]. Lihat nota Cukai & e-Invois di bawah |
 | **Bukan warganegara** | Pasport + bukti alamat | Bukti alamat mesti menunjukkan nama berdaftar dan alamat penuh di Malaysia, cth. bil utiliti, penyata kad kredit atau penyata bank [S1] |
 
 Keperluan fail: saiz bawah **5 MB**, format **PDF/JPEG/PNG**, dokumen belum tamat tempoh, nama sepadan dengan butiran yang diisi, dan nama fail tanpa aksara khas [S1].
@@ -262,8 +262,17 @@ Nama yang anda sahkan perlu sepadan dengan nama akaun bank penerima. Jika tidak,
 - [ ] Akaun bank atas nama yang sama seperti dokumen pengenalan
 - [ ] Tiada video lama yang melanggar Garis Panduan Komuniti (semak dan buang jika ada)
 
-:::note Cukai & e-invois
-Komisen affiliate ialah pendapatan. Lembaga Hasil Dalam Negeri (LHDN) mempunyai garis panduan khusus tentang layanan cukai pendapatan influencer media sosial [S33]. Ebook ini tidak memberi nasihat cukai. Rujuk portal LHDN [S34] atau perunding cukai bertauliah.
+:::warn Cukai & e-Invois: dua perkara berasingan
+**1. Syarat platform (TikTok).** TikTok meminta TIN semasa pengesahan identiti pencipta warganegara Malaysia [S1]. Ini ialah syarat untuk mengaktifkan akaun affiliate.
+
+**2. Kewajipan e-Invois anda (LHDN).** Sama ada anda sendiri wajib melaksanakan e-Invois ditentukan oleh LHDN, bukan oleh borang TikTok. Mengikut garis masa rasmi LHDN (dikemas kini 30 Ogos 2026) [S35]:
+
+- Fasa terakhir, bagi pembayar cukai dengan pendapatan atau jualan tahunan **sehingga RM5 juta**, bermula **1 Januari 2026**.
+- Pembayar cukai dengan pendapatan atau jualan tahunan **kurang daripada RM3 juta dikecualikan** daripada pelaksanaan e-Invois.
+
+**Percanggahan tarikh:** Panduan TikTok menyebut 1 Julai 2026 [S1], tetapi garis masa LHDN tidak menyenaraikan sebarang fasa yang bermula pada tarikh itu [S35]. Ikut garis masa LHDN untuk kewajipan cukai anda, dan ikut borang TikTok untuk syarat pendaftaran.
+
+Komisen affiliate ialah pendapatan. LHDN juga mempunyai garis panduan layanan cukai bagi pendapatan influencer media sosial [S33]. Ebook ini tidak memberi nasihat cukai. Rujuk portal LHDN [S34] atau perunding cukai bertauliah.
 :::
 
 ## Kesihatan Akaun: CHR dan PPS
@@ -286,11 +295,20 @@ Dua skor menentukan sama ada anda boleh terus mempromosi produk dengan lancar.
 
 | Pelanggaran (contoh daripada senarai rasmi) | Potongan maksimum |
 |---|---|
-| Kandungan AI tidak didedahkan, kandungan tidak asli, produk dilarang, produk tiruan, ketidaksepadanan jenama antara kandungan dan senarai produk | Sehingga **40 mata** |
-| Dakwaan produk mengelirukan, harga mengelirukan, lencongan trafik, janji ganjaran palsu, dakwaan pengurusan berat badan, kandungan sensasi | Sehingga **20 mata** |
+| Penyamaran kandungan janaan AI, kandungan tidak asli, produk dilarang atau tidak disokong, produk palsu, pemintasan jenama, ketidaksepadanan jenama antara kandungan dan senarai produk, kandungan yang menampilkan atau ditujukan kepada kanak-kanak bawah umur | Sehingga **40 mata** |
+| Kandungan AI tidak didedahkan, dakwaan mengelirukan tentang fungsi atau kesan produk, harga mengelirukan, lencongan trafik, janji ganjaran palsu, dakwaan pengurusan berat badan, penyiaran berbilang, produk tiruan, pelanggaran tanda dagangan, kandungan sensasi | Sehingga **20 mata** |
 | Kandungan tidak interaktif berkualiti rendah, dakwaan dibesar-besarkan, kandungan promosi tidak relevan | Sehingga **10 mata** |
 
 Sumber jadual: [S9]. Senarai penuh ada dalam halaman CHR rasmi.
+
+:::note Dua kategori AI yang berbeza
+Halaman CHR membezakan dua pelanggaran berkaitan AI [S9]:
+
+- **"Penyamaran Kandungan yang Dijana oleh AI"**: sehingga **40 mata**.
+- **"Perjanjian Tanpa Pendedahan bagi Kandungan yang Dijana oleh AI"**, iaitu kandungan AI yang tidak didedahkan: sehingga **20 mata**.
+
+Begitu juga, **produk palsu** (sehingga 40 mata) dan **produk tiruan** (sehingga 20 mata) ialah dua kategori berasingan. Label kategori di atas dipetik daripada halaman rasmi berbahasa Melayu.
+:::
 
 :::note Kuiz dasar
 Halaman CHR menyebut kuiz dasar pencipta yang muncul selepas pelanggaran sebagai salah satu cara memulihkan mata. Halaman yang sama memberi dua penerangan berbeza tentang jumlah mata yang dipulihkan [S9]. Ambil kuiz tersebut apabila ditawarkan, dan semak kesannya pada CHR anda.

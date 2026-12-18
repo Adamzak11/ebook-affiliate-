@@ -58,6 +58,7 @@
 | S32 | Influencer Guidelines — Principles and Standards for Responsible Influencer Marketing and Brand Collaborations (Communications and Multimedia Content Forum of Malaysia) | Release date: 1 December 2026 | https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf | Pendedahan (label utama "Iklan"/"Ad", label tambahan "Affiliate"), pendedahan lisan dalam video/LIVE, dakwaan benar, keputusan tidak tipikal, AI, urgensi palsu dalam LIVE, status sukarela (Kod Kandungan) |
 | S33 | Senarai perundangan Malaysia berkaitan (Appendix II, dokumen S32) | 1 December 2026 | https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf | Akta Perihal Dagangan 2011, Akta Pelindungan Pengguna 1999, Akta Hak Cipta 1987, Akta Cap Dagangan 2019, Akta Ubat (Iklan dan Jualan) 1956, Akta Keselamatan Dalam Talian 2025, dsb. |
 | S34 | Lembaga Hasil Dalam Negeri — e-Invois (portal) | Diakses 18/12/2026 | https://www.hasil.gov.my/e-invois/ | Rujukan lanjut sahaja; butiran cukai individu affiliate **tidak disahkan** dalam ebook ini. |
+| S35 | Garis Masa Pelaksanaan e-Invois (LHDN) | 30/08/2026 | https://www.hasil.gov.my/e-invois/pelaksanaan-e-invois-di-malaysia/garis-masa-pelaksanaan-e-invois/ | Fasa pelaksanaan mengikut pendapatan/jualan tahunan; fasa terakhir (sehingga RM5 juta) mulai 1 Januari 2026; pengecualian bagi pendapatan/jualan tahunan kurang daripada RM3 juta. Diakses 18/12/2026 |
 
 ## D. Sumber pihak ketiga yang disemak tetapi TIDAK dijadikan asas fakta
 

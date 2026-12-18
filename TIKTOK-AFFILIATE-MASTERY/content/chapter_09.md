@@ -14,7 +14,7 @@ Bab ini bermula dengan peraturan, kemudian memberikan prompt yang boleh anda sal
 - **Dasar Kandungan TikTok Shop Malaysia:** Kandungan janaan AI (imej, video, audio) dibenarkan **hanya jika** mematuhi Garis Panduan Komuniti dan dasar TikTok Shop. Pencipta **mesti menggunakan label AIGC**. Sebarang kandungan, termasuk AIGC, yang mengelirukan, menipu atau menyamar sebagai seseorang adalah dilarang [S7].
 - **Garis Panduan Komuniti TikTok:** TikTok memerlukan label yang jelas apabila AI atau suntingan digunakan untuk memaparkan orang atau adegan secara realistik. AIGC yang mengelirukan tentang perkara kepentingan awam atau yang membahayakan individu tidak dibenarkan [S23].
 - **Label automatik:** TikTok melabel secara automatik AIGC yang dibuat dengan kesan AI TikTok, dan AIGC daripada platform tertentu melalui **Content Credentials (C2PA)** [S26].
-- **Penalti:** Kandungan AI yang tidak didedahkan termasuk dalam kategori potongan **sehingga 40 mata CHR** [S9].
+- **Penalti:** Halaman CHR membezakan dua pelanggaran: **kandungan AI yang tidak didedahkan** (sehingga **20 mata**) dan **penyamaran kandungan janaan AI** (sehingga **40 mata**) [S9].
 :::
 
 :::policy Garis Panduan Influencer Malaysia (Content Forum, 1 Dis 2026)
@@ -341,7 +341,7 @@ sebelah-menyebelah. Tiada teks, tiada jenama.
 
 :::key Intipati Bab 9
 - AI ialah **pembantu**, bukan pengganti kejujuran dan rakaman produk sebenar.
-- **Label AIGC** wajib bagi kandungan janaan AI. AIGC tidak didedahkan boleh dipotong sehingga 40 mata CHR [S7, S9].
+- **Label AIGC** wajib bagi kandungan janaan AI. AIGC tidak didedahkan boleh dipotong sehingga 20 mata CHR, dan penyamaran kandungan AI sehingga 40 mata [S7, S9].
 - AI **tidak boleh mengubah ciri produk** dalam demonstrasi. Pendedahan tidak membetulkan paparan palsu [S32].
 - Gunakan struktur prompt **P-K-T-K-F** dan sentiasa beri fakta produk sendiri.
 - Simpan fail asal dan tangkapan skrin prompt sebagai bukti [S13].

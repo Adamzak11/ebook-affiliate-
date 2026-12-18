@@ -3,7 +3,7 @@
 **From Zero to Content That Converts**
 Panduan Lengkap Membina Strategi TikTok Affiliate di Malaysia · Brand: **MAMATKILAT**
 
-Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIATE_MASTERY_2027.pdf) (A4 potret, 175 halaman).
+Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIATE_MASTERY_2027.pdf) (A4 potret, 176 halaman).
 
 ---
 
@@ -14,7 +14,7 @@ Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIA
 | Halaman hadapan | Kulit, hak cipta & notis tanda dagangan, penafian & cara membaca, isi kandungan |
 | Bab 1–14 | Pengenalan → TikTok Shop Malaysia → Akaun → Product research → Analisis produk → 9 formula kandungan → Hook & copywriting → Penghasilan video → AI tools → Strategi kandungan → Analytics → Optimisation & scaling → Polisi & compliance → Pelan 30 hari |
 | Bonus 1–7 | 100 idea kandungan · 100 hook BM · 30 templat skrip · Product research checklist · Content planner 30 hari · 16 prompt AI · Performance tracker |
-| Rujukan | 34 sumber (S1–S34) dengan URL boleh klik, tarikh kemas kini dan tarikh akses |
+| Rujukan | 35 sumber (S1–S35) dengan URL boleh klik, tarikh kemas kini dan tarikh akses |
 | Penutup | Halaman penutup MAMATKILAT |
 
 ## Struktur projek
@@ -22,8 +22,8 @@ Output akhir: [`output/TIKTOK_AFFILIATE_MASTERY_2027.pdf`](output/TIKTOK_AFFILIA
 ```
 TIKTOK-AFFILIATE-MASTERY/
 ├── research/
-│   ├── research_sources.md   # Sumber tunggal rujukan (S1–S34); bahagian Rujukan PDF dijana daripada fail ini
-│   └── fact_check.md         # 89 dakwaan (F01–F89) dengan sumber & status pengesahan
+│   ├── research_sources.md   # Sumber tunggal rujukan (S1–S35); bahagian Rujukan PDF dijana daripada fail ini
+│   └── fact_check.md         # 94 dakwaan (F01–F94) dengan sumber & status pengesahan
 ├── content/
 │   ├── chapter_01.md … chapter_14.md
 │   └── bonus_01.md … bonus_07.md
@@ -90,17 +90,29 @@ PDF dirender kepada imej setiap halaman (`pdftoppm`) dan disemak melalui contact
 | # | Semakan | Keputusan |
 |---|---|---|
 | 1 | Fakta | Semua dakwaan dalam bab ditanda dengan sitasi kepada sumber dalam `fact_check.md`. Satu sitasi S22 dalam Bab 12 diperbetulkan kepada dakwaan yang disokong (kadar Target mengatasi Open) dan bakinya dilabel strategi penulis |
-| 2 | Sitasi | 33 daripada 34 sumber disitasi dalam teks (S27 hanya dalam Rujukan). Tiada ID sitasi yang tidak sah (disemak automatik semasa binaan) |
+| 2 | Sitasi | 34 daripada 35 sumber disitasi dalam teks (S27 hanya dalam Rujukan). Tiada ID sitasi yang tidak sah (disemak automatik semasa binaan) |
 | 3 | Ejaan BM | Imbasan corak kesilapan biasa (`di`+kata kerja, `samada`, perkataan berulang, `komisyen`, `afiliasi`): tiada kesilapan ditemui |
 | 4 | Konsistensi istilah | "Skor Kesesuaian Kandungan" diseragamkan (sebelum ini bercampur dengan "Content Fit Score"); "Pameran", "Pasaran Produk", "CHR", "PPS" konsisten |
-| 5 | Layout | 175 halaman disemak. Diperbaiki: jadual lembaran kerja terlalu sempit untuk ditulis, tajuk "Contoh Minggu" terpisah daripada jadualnya, jadual mingguan planner terbelah antara halaman, jadual tracker melimpah ke halaman seterusnya, pengepala jadual terpotong di tengah perkataan |
+| 5 | Layout | 176 halaman disemak. Diperbaiki: jadual lembaran kerja terlalu sempit untuk ditulis, tajuk "Contoh Minggu" terpisah daripada jadualnya, jadual mingguan planner terbelah antara halaman, jadual tracker melimpah ke halaman seterusnya, pengepala jadual terpotong di tengah perkataan |
 | 6 | Nombor halaman | Nombor halaman Isi Kandungan diambil daripada PDF sebenar dan sepadan dengan `page_map.json` |
 | 7 | Jadual & rajah | Semua rajah dalam sempadan; nombor rajah Bab 2 diselaraskan mengikut susunan (2.1 sampel, 2.2 CHR, 2.3 PPS) |
-| 8 | Pautan | 466 pautan dalaman: semua sasaran wujud. 33 URL luaran unik: semua memulangkan HTTP 200 pada 18/12/2026 |
+| 8 | Pautan | 485 pautan dalaman: semua sasaran wujud. 34 URL luaran unik: semua memulangkan HTTP 200 pada 18/12/2026 |
 | 9 | Kandungan terpotong | Semakan kotak sempadan teks (`pdftotext -bbox`): tiada perkataan melepasi margin. Halaman paling jarang masih mempunyai 68 perkataan (halaman pembahagi bab), maka tiada halaman kosong tidak sengaja |
 | 10 | Kelengkapan | 14 bab + 7 bonus + Rujukan + penutup. Setiap hari dalam pelan 30 hari mempunyai Objektif, Aktiviti, Hasil dan Checklist |
 
 Ciri PDF: A4 potret, tagged PDF, 45 bookmark, metadata lengkap, fon terbenam, saiz ≈ 5.3 MB.
+
+### Pembetulan selepas semakan luar (18 Disember 2026)
+
+Tiga isu yang dibangkitkan dalam semakan luar telah disahkan semula dengan sumber asal sebelum dibaiki:
+
+| Isu | Semakan semula | Pembetulan |
+|---|---|---|
+| Penalti AIGC dalam CHR | S9 (dikemas kini 19/10/2026) membezakan "Penyamaran Kandungan yang Dijana oleh AI" (sehingga 40 mata) daripada AIGC tidak didedahkan (sehingga 20 mata). **Ebook tersilap menulis 40 mata untuk AIGC tidak didedahkan.** | Dibetulkan dalam Bab 1, 2, 9, 13 dan Bonus 6. Semakan yang sama menemui satu lagi kesilapan: produk palsu (40) dan produk tiruan (20) ialah kategori berasingan. Jadual CHR dalam Bab 2 dikemas kini dengan kategori tambahan |
+| TIN dan e-Invois | S1 mengaitkan TIN dengan e-invois mulai 1 Julai 2026, tetapi garis masa LHDN (S35, dikemas kini 30/08/2026) tiada fasa pada tarikh itu; fasa terakhir (≤ RM5 juta) mulai 1 Januari 2026 dan pendapatan/jualan tahunan < RM3 juta dikecualikan | Bab 2 dan 13 kini memisahkan syarat platform (TIN untuk TikTok) daripada kewajipan e-Invois individu (LHDN), dan menyatakan percanggahan tarikh. Sumber S35 ditambah |
+| Atribusi komisen | S4 dan S10 dibaca semula | Bab 1 ditambah jadual "Atribusi mengikut saluran" (video, LIVE, Pameran, pautan luar aplikasi) dan enam contoh situasi. Ebook menyatakan secara jelas bahawa peraturan khusus berbeza bagi video, LIVE dan Pameran tidak dinyatakan dalam halaman rasmi |
+
+Rekod dakwaan berkaitan: F04, F42, F70 (diperbetulkan) dan F90–F94 (baharu) dalam `research/fact_check.md`.
 
 ### Had yang diketahui
 

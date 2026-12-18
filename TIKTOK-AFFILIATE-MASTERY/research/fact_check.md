@@ -18,7 +18,7 @@
 | F01 | Untuk menjadi Pencipta Affiliate di Malaysia: sekurang-kurangnya 1,000 pengikut dan berumur 18 tahun ke atas | S1, S2 | ✅ | Kedua-dua halaman konsisten |
 | F02 | Akaun Kerajaan, Ahli Politik dan Parti Politik (GPPPA) tidak layak | S1, S2 | ✅ | |
 | F03 | Tiada rekod kebenaran e-dagang pernah dibatalkan; akaun TikTok Shop yang dipautkan tiada risiko pelanggaran | S1, S2 | ✅ | |
-| F04 | Warganegara: MyKad + TIN. Bukan warganegara: pasport + bukti alamat | S1 | ✅ | S1 menyatakan TIN wajib di bawah peraturan e-invois berkuat kuasa 1 Julai 2026 |
+| F04 | Warganegara: MyKad + TIN. Bukan warganegara: pasport + bukti alamat | S1 | ✅ | S1 menyatakan TIN wajib dan mengaitkannya dengan e-invois mulai 1 Julai 2026. **Tarikh ini bercanggah dengan garis masa LHDN (S35)**: lihat F92. Ebook membezakan syarat platform daripada kewajipan e-Invois |
 | F05 | Fail pengesahan < 5 MB, PDF/JPEG/PNG | S1 | ✅ | |
 | F06 | Ada dua jenis: Pencipta Berkongsi Pautan Sahaja (Link-Sharing-Only) dan Pencipta Affiliate | S1, S2, S10 | ✅ | |
 | F07 | Link-Sharing-Only: tiada syarat pengikut; tidak boleh jana komisen dari video pendek/LIVE; Showcase tersembunyi | S2, S3 | ✅ | |
@@ -71,7 +71,7 @@
 |---|---|---|---|---|
 | F40 | CHR skala 0–1,000; pencipta baharu bermula pada 200 | S9 | ✅ | |
 | F41 | Tahap CHR: 200–1,000 sihat; 151–199 perlu penambahbaikan; 1–150 berisiko; 0 = akses e-dagang ditamatkan kekal | S9 | ✅ | |
-| F42 | Potongan sehingga 40 mata (cth. AIGC tidak didedahkan, kandungan tidak asli, produk dilarang); sehingga 20 (dakwaan mengelirukan, lencongan trafik, harga mengelirukan); sehingga 10 (kandungan tidak interaktif, dakwaan dibesar-besarkan) | S9 | ✅ | |
+| F42 | Potongan sehingga 40 mata (cth. penyamaran kandungan janaan AI, kandungan tidak asli, produk dilarang, produk palsu, ketidaksepadanan jenama); sehingga 20 (cth. AIGC tidak didedahkan, dakwaan mengelirukan, lencongan trafik, harga mengelirukan, penyiaran berbilang, produk tiruan); sehingga 10 (kandungan tidak interaktif, dakwaan ditokok tambah, promosi tidak relevan) | S9 | ✅ | **Diperbetulkan 18/12/2026** selepas semakan semula S9: versi awal ebook tersilap meletakkan "AIGC tidak didedahkan" dan "produk tiruan" dalam kategori 40 mata |
 | F43 | Ambang 150 / 100 / 50: sekatan video beli-belah, LIVE & Pameran selama 3 / 7 / 14 hari | S9 | ✅ | |
 | F44 | Potongan mata reset selepas 90 hari | S9, S13 | ✅ | |
 | F45 | Cara menambah mata CHR melalui kuiz | S9 | ⚠️ | S9 menyebut +5 mata bagi skor penuh kuiz, tetapi bahagian lain menyebut 100% skor kuiz membuang 1 mata pelanggaran. **Ebook hanya menyatakan bahawa kuiz dasar boleh membantu memulihkan mata, tanpa angka.** |
@@ -109,7 +109,7 @@
 | F67 | TikTok mewajibkan label pada AIGC yang memaparkan adegan/orang yang kelihatan realistik | S23, S26 | ✅ | |
 | F68 | TikTok melabel secara automatik AIGC daripada kesan AI TikTok dan kandungan dengan Content Credentials (C2PA) | S26 | ✅ | |
 | F69 | Label automatik tidak boleh dibuang oleh pencipta | S27 | 🟡 | Melalui petikan indeks carian sahaja |
-| F70 | AIGC yang tidak didedahkan boleh menyebabkan potongan CHR sehingga 40 mata | S9 | ✅ | |
+| F70 | AIGC yang tidak didedahkan: potongan sehingga **20** mata. Penyamaran kandungan janaan AI: sehingga **40** mata | S9 | ✅ | **Diperbetulkan 18/12/2026** (sebelum ini ditulis 40 mata untuk AIGC tidak didedahkan). Label rasmi BM: "Perjanjian Tanpa Pendedahan bagi Kandungan yang Dijana oleh AI" (20) dan "Penyamaran Kandungan yang Dijana oleh AI" (40) |
 | F71 | AI tidak boleh digunakan untuk memalsukan pengalaman peribadi, kepuasan pengguna atau prestasi produk; suntingan yang menyalahgambarkan rupa/prestasi produk tidak dibenarkan walaupun didedahkan | S32 (6.2.2, 6.2.5, 6.2.6) | ✅ | Garis panduan industri Malaysia (sukarela di bawah Kod Kandungan) |
 | F72 | Bukti rayuan AIGC: metadata fail asal & tangkapan skrin prompt | S13 | ✅ | |
 
@@ -144,6 +144,11 @@
 | F87 | Garis panduan cukai LHDN untuk influencer wujud ("Guidelines on Tax Treatment on Income of Social Media Influencer") | S33 | ✅ | Butiran kandungan **tidak disahkan**; ebook menyarankan rujuk LHDN/perunding cukai |
 | F88 | Pendedahan diperlukan apabila pencipta menerima manfaat, termasuk produk percuma dan komisen | S32 (4.1.1, 4.1.2, FAQ 4) | ✅ | Digunakan dalam Bab 13 (review jujur) |
 | F89 | Pandangan mesti mencerminkan pendapat dan pengalaman sebenar; jangan nyatakan penggunaan peribadi jika tidak pernah guna | S32 (5.1.1) | ✅ | Digunakan dalam Bab 13 |
+| F90 | Garis masa e-Invois LHDN: fasa terakhir (pendapatan/jualan tahunan sehingga RM5 juta) mulai 1 Januari 2026; kurang daripada RM3 juta dikecualikan | S35 | ✅ | Halaman dikemas kini 30/08/2026 |
+| F91 | Produk palsu: sehingga 40 mata CHR; produk tiruan: sehingga 20 mata | S9 | ✅ | Ditambah selepas semakan semula S9 |
+| F92 | Tarikh e-invois 1 Julai 2026 dalam panduan TikTok | S1, S35 | ⚠️ | S1 menyebut 1 Julai 2026; garis masa LHDN (S35) tiada fasa bermula pada tarikh itu. Ebook menyatakan percanggahan dan menasihati pembaca mengikut LHDN untuk kewajipan cukai |
+| F93 | Atribusi pautan luar aplikasi: Direct & Indirect masing-masing 7 hari; hanya pautan produk menyokong Indirect; pautan kempen/kedai/Pameran Direct sahaja; pautan Pameran untuk Pencipta Affiliate sahaja; pengesahan umur & butiran bank diperlukan | S10 | ✅ | |
+| F94 | Pesanan daripada video, LIVE, Pameran dan pautan direkodkan dalam Pesanan Affiliate; tiada peraturan atribusi khusus yang berbeza dinyatakan untuk video, LIVE atau Pameran | S4 | ✅ | Ebook menyatakan secara jelas bahawa peraturan khusus "tidak dinyatakan" |
 
 ## 10. Dakwaan yang sengaja TIDAK dibuat dalam ebook
 

@@ -125,7 +125,7 @@ Ulasan pembeli ialah sumber research paling jujur yang anda ada secara percuma.
 - Gambar produk terlalu "sempurna" berbanding foto pembeli.
 - Ulasan menyebut produk berbeza daripada gambar atau penerangan.
 - Penerangan produk penuh dakwaan seperti "100% berkesan", "sembuh", "kurus" tanpa bukti.
-- Jenama terkenal dengan harga terlalu murah: kemungkinan tiruan. Mempromosi produk tiruan boleh dipotong sehingga 40 mata CHR [S9].
+- Jenama terkenal dengan harga terlalu murah: kemungkinan palsu atau tiruan. Mempromosi produk palsu boleh dipotong sehingga 40 mata CHR, dan produk tiruan sehingga 20 mata [S9].
 - Penjual dengan penilaian kedai rendah atau banyak aduan penghantaran.
 
 ## Analisis Pesaing

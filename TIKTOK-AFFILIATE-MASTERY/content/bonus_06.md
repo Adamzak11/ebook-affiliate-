@@ -8,7 +8,7 @@ kicker: Koleksi prompt tambahan yang boleh disalin terus ke ChatGPT atau Claude.
 - AI boleh **salah**. Semak setiap fakta, harga dan ciri produk dengan senarai produk dan produk sebenar.
 - Jangan masukkan maklumat peribadi (MyKad, nombor akaun bank, alamat) ke dalam AI.
 - AI tidak boleh digunakan untuk memalsukan pengalaman peribadi, kepuasan pengguna atau prestasi produk [S32].
-- Kandungan AI yang realistik mesti dilabel [S23, S26]. AIGC yang tidak didedahkan boleh dipotong sehingga 40 mata CHR [S9].
+- Kandungan AI yang realistik mesti dilabel [S23, S26]. AIGC yang tidak didedahkan boleh dipotong sehingga 20 mata CHR, dan penyamaran kandungan janaan AI sehingga 40 mata [S9].
 - Hasil AI ialah **draf**. Anda bertanggungjawab sepenuhnya ke atas apa yang disiarkan.
 :::
 

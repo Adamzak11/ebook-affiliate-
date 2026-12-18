@@ -134,6 +134,30 @@ Bagi **pautan affiliate** yang dikongsi di luar aplikasi, terdapat dua jenis atr
 | **Direct Attribution** | Pembeli membeli produk yang dipautkan terus | 100% daripada kadar komisen produk |
 | **Indirect Attribution** | Pembeli klik pautan anda, kemudian membeli produk lain yang dicadangkan TikTok Shop | 50% daripada kadar komisen asal |
 
+### Atribusi mengikut saluran
+
+Peraturan atribusi tidak sama untuk semua cara pembeli sampai ke produk anda. Jadual ini merumuskan apa yang **dinyatakan** dalam halaman rasmi, dan apa yang **tidak dinyatakan**.
+
+| Saluran | Apa yang dinyatakan secara rasmi | Sumber |
+|---|---|---|
+| **Video pendek** | Pesanan daripada video direkodkan dalam Pesanan Affiliate. Peraturan umum terpakai: pembelian dalam 7 hari selepas klik produk, dan klik terakhir menentukan pencipta. Halaman rasmi **tidak** menyatakan peraturan khusus yang berbeza bagi video. | [S4] |
+| **LIVE** | Pesanan daripada LIVE juga direkodkan dalam Pesanan Affiliate. Peraturan khusus yang berbeza bagi LIVE **tidak** dinyatakan. | [S4] |
+| **Pameran (Showcase)** | Pesanan daripada Pameran direkodkan dalam Pesanan Affiliate. Peraturan khusus yang berbeza **tidak** dinyatakan. | [S4] |
+| **Pautan affiliate di luar aplikasi** | Direct 100% dan Indirect 50%, masing-masing dalam tempoh 7 hari. Hanya **pautan produk** menyokong Indirect Attribution; pautan kempen, kedai dan Pameran memberi Direct Attribution sahaja. Pautan Pameran untuk Pencipta Affiliate sahaja. Pautan sah maksimum **100 hari**. Pengesahan umur dan butiran bank perlu dilengkapkan. | [S10] |
+
+:::example Contoh atribusi mengikut situasi (contoh rekaan untuk latihan)
+| Situasi | Hasil mengikut peraturan rasmi |
+|---|---|
+| **Video:** Aina klik produk dalam video anda dan membelinya 3 hari kemudian, tanpa klik pencipta lain. | Pesanan dikira kepada anda: dalam 7 hari, dan klik anda yang terakhir [S4]. |
+| **Video + LIVE:** Aina klik produk dalam video anda, kemudian klik produk yang sama dalam LIVE pencipta lain sebelum membayar. | Pesanan dikira kepada pencipta LIVE, kerana kliknya yang terakhir [S4, S10]. |
+| **Pautan luar aplikasi, produk sama:** Pembeli klik pautan produk anda dan membeli produk itu. | Direct Attribution: 100% kadar komisen [S10]. |
+| **Pautan luar aplikasi, produk lain:** Pembeli klik pautan produk anda, tetapi membeli produk penjual lain melalui cadangan TikTok Shop. | Indirect Attribution: 50% kadar asal [S10]. |
+| **Pautan kedai atau Pameran:** Pembeli klik pautan Pameran anda dan membeli produk. | Direct Attribution sahaja. Pautan selain pautan produk tidak menyokong Indirect [S10]. |
+| **Pembelian kemudian tanpa klik:** Pembeli pernah klik pautan anda, kemudian datang semula dan membeli tanpa klik pautan anda lagi. | Tiada komisen [S4]. |
+:::
+
+Untuk butiran setiap pesanan, semak tab **Pesanan Affiliate** dalam Creator Center. Di situ anda boleh lihat sama ada pesanan datang daripada video, LIVE, Pameran atau pautan [S4].
+
 ### Bila komisen dibayar?
 
 :::warn Maklumat rasmi bercanggah: semak dalam Creator Center
@@ -168,7 +192,7 @@ Kesimpulan selamat: masa pembayaran **bergantung pada jenis penyelesaian penjual
 :::
 
 :::myth "AI boleh buat semua video, tak perlu dedah."
-**Realiti:** Kandungan janaan AI (AIGC) dibenarkan hanya jika mematuhi dasar dan **wajib menggunakan label AIGC** [S7]. AIGC yang tidak didedahkan boleh dipotong sehingga 40 mata CHR [S9].
+**Realiti:** Kandungan janaan AI (AIGC) dibenarkan hanya jika mematuhi dasar dan **wajib menggunakan label AIGC** [S7]. AIGC yang tidak didedahkan boleh dipotong sehingga 20 mata CHR, manakala penyamaran menggunakan kandungan janaan AI boleh dipotong sehingga 40 mata [S9].
 :::
 
 ## Kesilapan Beginner
